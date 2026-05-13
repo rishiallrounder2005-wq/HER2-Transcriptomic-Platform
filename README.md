@@ -1,4 +1,4 @@
-# Integrated Transcriptomic and Therapeutic Simulation Platform for HER2-Positive Brain Metastasis
+# 🧬 Integrated Transcriptomic and Therapeutic Simulation Platform for HER2-Positive Brain Metastasis
 A web-based computational research platform integrating transcriptomic analysis, network biology, and therapeutic simulation to investigate HER2-positive breast cancer brain metastasis — with a focus on T-DXd (trastuzumab deruxtecan) response modelling and blood–brain barrier permeability.
 
 ## Table of Contents
